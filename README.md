@@ -15,6 +15,13 @@ Everything below is software I wanted and couldn't find, built my way.
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,bash,arch,linux,godot,lua,js,githubactions" alt="Kotlin, Android Studio, Bash, Arch Linux, Linux, Godot, Lua, JavaScript, GitHub Actions">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
+    <img src="divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
+
 ## How I work
 
 - **Build it myself.** When the tool I want doesn't exist, or what's out there doesn't fit, I
@@ -23,6 +30,20 @@ Everything below is software I wanted and couldn't find, built my way.
   games.
 - **Care about the details.** Tests, CI and a documented release process on the projects I
   ship.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="fastfetch-dark.svg">
+    <img src="fastfetch-light.svg" alt="fastfetch: psyberition@github, demiArch, Hyprland, Ghostty, nushell, Neovim, Corne (ZMK), Godot 4" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
+    <img src="divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## What I built instead
 
@@ -76,6 +97,13 @@ questions, and get a complete system that you can keep current without flashing 
 When the game I want doesn't exist, I create it myself. My games are built in Godot 4 with
 GDScript and are in development.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
+    <img src="divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
+
 ## How it's built
 
 ### Arcessa Launcher
@@ -118,12 +146,26 @@ GDScript and are in development.
 - **ISO.** `iso/build.sh` builds the netinstall ISO from Arch's releng profile, and a GitHub
   Actions workflow builds the ISO.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
+    <img src="divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
+
 ## Tech stack
 
 **Languages:** Kotlin, Shell, GDScript, Lua, JavaScript
 **Platforms and tools:** Android, Jetpack Compose, Gradle, Godot 4, Arch Linux, Hyprland,
 btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
+    <img src="divider-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## Contact
 
@@ -136,13 +178,13 @@ Questions, feedback or collaboration: open an issue on the relevant repository, 
 [arcessa-releases]: https://github.com/PSYberition/arcessa-launcher/releases/latest
 [arcessa-license]: https://github.com/PSYberition/arcessa-launcher/blob/main/LICENSE
 [arcessa-ci]: https://github.com/PSYberition/arcessa-launcher/actions/workflows/build.yml
-[arcessa-release-badge]: https://img.shields.io/github/v/release/PSYberition/arcessa-launcher?style=flat-square&label=release&color=2ea8a0
-[arcessa-license-badge]: https://img.shields.io/github/license/PSYberition/arcessa-launcher?style=flat-square&color=2ea8a0
+[arcessa-release-badge]: https://img.shields.io/github/v/release/PSYberition/arcessa-launcher?style=flat-square&label=release&color=0969da
+[arcessa-license-badge]: https://img.shields.io/github/license/PSYberition/arcessa-launcher?style=flat-square&color=0969da
 [arcessa-ci-badge]: https://img.shields.io/github/actions/workflow/status/PSYberition/arcessa-launcher/build.yml?style=flat-square&label=build
 
 [demiarch-releases]: https://github.com/PSYberition/demiArch/releases/latest
 [demiarch-license]: https://github.com/PSYberition/demiArch/blob/main/LICENSE
 [demiarch-iso]: https://github.com/PSYberition/demiArch/actions/workflows/build-iso.yml
-[demiarch-release-badge]: https://img.shields.io/github/v/release/PSYberition/demiArch?sort=semver&style=flat-square&label=release&color=1793d1
-[demiarch-license-badge]: https://img.shields.io/github/license/PSYberition/demiArch?style=flat-square&color=1793d1
+[demiarch-release-badge]: https://img.shields.io/github/v/release/PSYberition/demiArch?sort=semver&style=flat-square&label=release&color=0969da
+[demiarch-license-badge]: https://img.shields.io/github/license/PSYberition/demiArch?style=flat-square&color=0969da
 [demiarch-iso-badge]: https://img.shields.io/github/actions/workflow/status/PSYberition/demiArch/build-iso.yml?branch=main&label=ISO%20build&style=flat-square

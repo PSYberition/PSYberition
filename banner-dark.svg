@@ -2,8 +2,8 @@
   <title id="banner-title">PSYberition: build --dont-settle</title>
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#adc6ff"/>
-      <stop offset="1" stop-color="#debcdf"/>
+      <stop offset="0" stop-color="#4493f8"/>
+      <stop offset="1" stop-color="#3fb950"/>
     </linearGradient>
     <clipPath id="reveal-name"><rect class="reveal reveal-name" x="131.97" y="18" width="351.2" height="66"/></clipPath>
     <clipPath id="reveal-role"><rect class="reveal reveal-role" x="131.97" y="118" width="792.8" height="44"/></clipPath>
@@ -117,21 +117,21 @@
     }
   </style>
 
-  <rect width="1200" height="300" rx="22" fill="#131b2c"/>
+  <rect width="1200" height="300" rx="22" fill="#151b23"/>
   <rect x="4" y="4" width="1192" height="292" rx="18" fill="none" stroke="url(#border)" stroke-width="8"/>
 
-  <text class="mono" x="60" y="62" font-size="26" fill="#b9ca4a">~</text>
-  <text class="mono" x="98.0" y="62" font-size="26" fill="#70c0b1">&#x276F;</text>
-  <text class="mono" x="1140" y="60" font-size="20" text-anchor="end" fill="#b294bb">psyberition@github</text>
+  <text class="mono" x="60" y="62" font-size="26" fill="#3fb950">~</text>
+  <text class="mono" x="98.0" y="62" font-size="26" fill="#4493f8">&#x276F;</text>
+  <text class="mono" x="1140" y="60" font-size="20" text-anchor="end" fill="#9198a1">psyberition@github</text>
 
   <g clip-path="url(#reveal-name)">
-    <text class="mono" x="131.97" y="72" font-size="46" font-weight="700" fill="#ffffff" textLength="311.2" lengthAdjust="spacingAndGlyphs">PSYberition</text>
+    <text class="mono" x="131.97" y="72" font-size="46" font-weight="700" fill="#f0f6fc" textLength="311.2" lengthAdjust="spacingAndGlyphs">PSYberition</text>
   </g>
   <g clip-path="url(#reveal-role)">
-    <text class="mono" x="131.97" y="150" font-size="24" font-weight="400" fill="#ffffff" textLength="752.8" lengthAdjust="spacingAndGlyphs">Developer of Linux systems, Android apps, and games</text>
+    <text class="mono" x="131.97" y="150" font-size="24" font-weight="400" fill="#f0f6fc" textLength="752.8" lengthAdjust="spacingAndGlyphs">Developer of Linux systems, Android apps, and games</text>
   </g>
   <g clip-path="url(#reveal-motto)">
-    <text class="mono" x="131.97" y="196" font-size="24" font-weight="700" fill="#adc6ff" textLength="280.4" lengthAdjust="spacingAndGlyphs">build --dont-settle</text>
+    <text class="mono" x="131.97" y="196" font-size="24" font-weight="700" fill="#4493f8" textLength="280.4" lengthAdjust="spacingAndGlyphs">build --dont-settle</text>
   </g>
-  <rect class="cursor" x="0" y="0" width="17.7" height="3.5" fill="#ffffff"/>
+  <rect class="cursor" x="0" y="0" width="17.7" height="3.5" fill="#f0f6fc"/>
 </svg>
