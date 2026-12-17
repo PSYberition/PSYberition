@@ -179,19 +179,19 @@ btrfs, Limine, matugen, ZMK, GitHub Actions
 Questions, feedback or collaboration: open an issue on the relevant repository, or email
 [dev@berition.com](mailto:dev@berition.com).
 
-[arcessa]: https://github.com/PSYberition/arcessa-launcher
-[demiarch]: https://github.com/PSYberition/demiArch
+[arcessa]: https://github.com/berition/arcessa-launcher
+[demiarch]: https://github.com/berition/demiArch
 
-[arcessa-releases]: https://github.com/PSYberition/arcessa-launcher/releases/latest
-[arcessa-license]: https://github.com/PSYberition/arcessa-launcher/blob/main/LICENSE
-[arcessa-ci]: https://github.com/PSYberition/arcessa-launcher/actions/workflows/build.yml
-[arcessa-release-badge]: https://img.shields.io/github/v/release/PSYberition/arcessa-launcher?style=flat-square&label=release&color=0969da
-[arcessa-license-badge]: https://img.shields.io/github/license/PSYberition/arcessa-launcher?style=flat-square&color=0969da
-[arcessa-ci-badge]: https://img.shields.io/github/actions/workflow/status/PSYberition/arcessa-launcher/build.yml?style=flat-square&label=build
+[arcessa-releases]: https://github.com/berition/arcessa-launcher/releases/latest
+[arcessa-license]: https://github.com/berition/arcessa-launcher/blob/main/LICENSE
+[arcessa-ci]: https://github.com/berition/arcessa-launcher/actions/workflows/build.yml
+[arcessa-release-badge]: https://img.shields.io/github/v/release/berition/arcessa-launcher?style=flat-square&label=release&color=0969da
+[arcessa-license-badge]: https://img.shields.io/github/license/berition/arcessa-launcher?style=flat-square&color=0969da
+[arcessa-ci-badge]: https://img.shields.io/github/actions/workflow/status/berition/arcessa-launcher/build.yml?style=flat-square&label=build
 
-[demiarch-releases]: https://github.com/PSYberition/demiArch/releases/latest
-[demiarch-license]: https://github.com/PSYberition/demiArch/blob/main/LICENSE
-[demiarch-iso]: https://github.com/PSYberition/demiArch/actions/workflows/build-iso.yml
-[demiarch-release-badge]: https://img.shields.io/github/v/release/PSYberition/demiArch?sort=semver&style=flat-square&label=release&color=0969da
-[demiarch-license-badge]: https://img.shields.io/github/license/PSYberition/demiArch?style=flat-square&color=0969da
-[demiarch-iso-badge]: https://img.shields.io/github/actions/workflow/status/PSYberition/demiArch/build-iso.yml?branch=main&label=ISO%20build&style=flat-square
+[demiarch-releases]: https://github.com/berition/demiArch/releases/latest
+[demiarch-license]: https://github.com/berition/demiArch/blob/main/LICENSE
+[demiarch-iso]: https://github.com/berition/demiArch/actions/workflows/build-iso.yml
+[demiarch-release-badge]: https://img.shields.io/github/v/release/berition/demiArch?sort=semver&style=flat-square&label=release&color=0969da
+[demiarch-license-badge]: https://img.shields.io/github/license/berition/demiArch?style=flat-square&color=0969da
+[demiarch-iso-badge]: https://img.shields.io/github/actions/workflow/status/berition/demiArch/build-iso.yml?branch=main&label=ISO%20build&style=flat-square
