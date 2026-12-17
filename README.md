@@ -33,8 +33,15 @@ Everything below is software I wanted and couldn't find, built my way.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="fastfetch-dark.svg">
-    <img src="fastfetch-light.svg" alt="fastfetch: psyberition@github, demiArch, Hyprland, Ghostty, nushell, Neovim, Corne (ZMK), Godot 4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="demiarch-fetch-dark.svg">
+    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@github, demiArch, Hyprland, Ghostty, nushell, Neovim, Corne (ZMK), Godot 4" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="arcessa-fetch-dark.svg">
+    <img src="arcessa-fetch-light.svg" alt="arcessa-fetch: psyberition@arcessa, Arcessa Launcher, Android 8.0+, Kotlin, Jetpack Compose (Material 3), about 1.5 MB, GPL-3.0, github / play / fdroid builds, latest v1.4.0" width="100%">
   </picture>
 </p>
 
