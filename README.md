@@ -34,7 +34,7 @@ Everything below is software I wanted and couldn't find, built my way.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="demiarch-fetch-dark.svg">
-    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@github, demiArch, Hyprland, Ghostty, nushell, Neovim, Corne (ZMK), Godot 4" width="100%">
+    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@demiarch, demiArch, Arch Linux, Limine, btrfs, standard / tiling / none desktops, Hyprland, matugen, 0BSD, latest v0.1.19" width="100%">
   </picture>
 </p>
 
